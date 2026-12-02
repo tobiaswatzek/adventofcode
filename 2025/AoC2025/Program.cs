@@ -10,4 +10,5 @@ Console.WriteLine("AoC 2025");
 // await DaySix.Run();
 // await DaySeven.Run();
 // await DayEight.Run();
-await DayNine.Run();
+// await DayNine.Run();
+await DayEleven.Run();
