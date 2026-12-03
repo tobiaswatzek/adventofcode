@@ -1,4 +1,3 @@
-use std::collections::HashMap;
 use std::{fs, path::PathBuf};
 
 pub fn solve(input_path: &PathBuf) -> (String, String) {
@@ -26,6 +25,6 @@ fn solve_first(input: &str) -> usize {
     position
 }
 
-fn solve_second(input: &str) -> i64 {
+fn solve_second(_input: &str) -> i64 {
     0
 }
